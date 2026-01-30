@@ -1,17 +1,52 @@
-# React + Vite
+# Emoji Generator 🎨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+เว็บแอพพลิเคชันสำหรับเปลี่ยนรูปภาพของคุณให้กลายเป็น **Emoji Mosaic**, **ASCII Art** และ **Pixel Art** สุดเจ๋ง!
+โปรเจคนี้ได้รับแรงบันดาลใจจากการทดลองศิลปะอีโมจิของ The New York Times โดยเน้นดีไซน์ที่ทันสมัยและใช้งานง่าย
 
-Currently, two official plugins are available:
+![Preview](./public/vite.svg) 
+*(คุณสามารถเปลี่ยนรูป Preview นี้เป็น Screen shot ของแอพได้ภายหลัง)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ ฟีเจอร์หลัก (Features)
 
-## React Compiler
+*   **3 โหมดการแสดงผล**:
+    *   😊 **Emoji Mode**: สร้างภาพด้วยอีโมจิ (สามารถเลือกหมวดหมู่ได้ เช่น ธรรมชาติ, หัวใจ, อาหาร)
+    *   🔡 **ASCII Mode**: สร้างภาพด้วยตัวอักษร (เลือกได้ทั้งแบบสีและขาวดำ High Contrast)
+    *   🟦 **Pixel Mode**: สร้างภาพพิกเซลอาร์ตแบบ Retro
+*   **ปรับแต่งได้ตามใจ**: ปรับความละเอียด (Density) ของภาพได้
+*   **ความเป็นส่วนตัว**: ประมวลผลรูปภาพทั้งหมดภายใน Browser ของคุณ (Client-side only) ไม่มีการอัพโหลดรูปขึ้น Server
+*   **ดีไซน์สวยงาม**: UI ทันสมัย รองรับ Dark Mode และอนิเมชั่นลื่นไหล
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 วิธีรันโปรเจค (Getting Started)
 
-## Expanding the ESLint configuration
+สิ่งที่คุณต้องมี: [Node.js](https://nodejs.org/) (แนะนำเวอร์ชั่น 18 หรือใหม่กว่า)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# emoji_generate
+1.  **Clone โปรเจค** (ถ้ายังไม่ได้ทำ):
+    ```bash
+    git clone https://github.com/bioheart/emoji_generate.git
+    cd emoji_generate
+    ```
+
+2.  **ติดตั้ง Dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **รันเซิฟเวอร์ (Development Server)**:
+    ```bash
+    npm run dev
+    ```
+    จากนั้นเปิด Browser ไปที่ลิงก์ที่แสดงใน Terminal (เช่น `http://localhost:5173`)
+
+## 🎮 วิธีเล่น (How to Use)
+
+1.  **อัพโหลดรูปภาพ**: ลากไฟล์รูปภาพมาวาง หรือคลิกที่พื้นที่ Upload ตรงกลาง
+2.  **ปรับแต่ง**: ใช้เมนูทางด้านซ้ายเพื่อ:
+    *   เลือก **Rendering Mode** (Emoji, ASCII, Pixel)
+    *   ปรับ **Density** เพื่อเพิ่ม/ลดความละเอียด
+    *   (สำหรับโหมด Emoji) เลือก **Emoji Set** เพื่อเปลี่ยนธีมของอีโมจิ
+    *   (สำหรับโหมด ASCII) เลือก **Color** หรือ **Black & White**
+3.  **ดาวน์โหลด**: เมื่อพอใจแล้ว กดปุ่ม **Download** เพื่อบันทึกผลงานเป็นไฟล์ PNG
+
+---
+
+พัฒนาด้วย 💖 โดยใช้ React, Vite และ TailwindCSS
